@@ -42,6 +42,8 @@
 
 ## 📖 Content Navigation
 
+[Browse the 24 Colab notebooks by chapter](./docs/colab-notebook-plan.md#chapters-and-notebook-counts)
+
 | Chapter | Key Content | Status |
 | --- | --- | --- |
 | [Preface](./docs/README.md) | Project origin, background, and reader recommendations | ✅ |

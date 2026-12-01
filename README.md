@@ -47,6 +47,8 @@
 
 ## 📖 内容导航
 
+[按章节浏览 24 个 Colab 配套实验](./docs/colab-notebook-plan.md#chapters-and-notebook-counts)
+
 | 章节 | 关键内容 | 状态 |
 | --- | --- | --- |
 | [学习与环境准备](./docs/学习与环境准备.md) | 分章依赖、硬件建议与实践入口 | ✅ |

@@ -2,6 +2,8 @@
 
 ## 2.1 注意力机制
 
+配套实验：[查看注意力权重与因果掩码](./01_attention.ipynb) · [Open in Colab](https://colab.research.google.com/github/baixiaokuang/happy-llm/blob/main/docs/chapter2/01_attention.ipynb)
+
 ### 2.1.1 什么是注意力机制
 
 随着 NLP 从统计机器学习向深度学习迈进，作为 NLP 核心问题的文本表示方法也逐渐从统计学习向深度学习迈进。正如我们在第一章所介绍的，文本表示从最初的通过统计学习模型进行计算的向量空间模型、语言模型，通过 Word2Vec 的单层神经网络进入到通过神经网络学习文本表示的时代。但是，从 计算机视觉（Computer Vision，CV）为起源发展起来的神经网络，其核心架构有三种：
@@ -327,6 +329,8 @@ class MultiHeadAttention(nn.Module):
 
 ## 2.2 Encoder-Decoder
 
+配套实验：[追踪编码器、解码器与交叉注意力](./02_encoder_decoder_blocks.ipynb) · [Open in Colab](https://colab.research.google.com/github/baixiaokuang/happy-llm/blob/main/docs/chapter2/02_encoder_decoder_blocks.ipynb)
+
 在上一节，我们详细介绍了 Transformer 的核心——注意力机制。在《Attention is All You Need》一文中，作者通过仅使用注意力机制而抛弃传统的 RNN、CNN 架构搭建出 Transformer 模型，从而带来了 NLP 领域的大变革。在 Transformer 中，使用注意力机制的是其两个核心组件——Encoder（编码器）和 Decoder（解码器）。事实上，后续基于 Transformer 架构而来的预训练语言模型基本都是对 Encoder-Decoder 部分进行改进来构建新的模型架构，例如只使用 Encoder 的 BERT、只使用 Decoder 的 GPT 等。
 
 在本节中，我们将以上一节所介绍的 注意力机制为基础，从 Transformer 所针对的 Seq2Seq 任务出发，解析 Transformer 的 Encoder-Decoder 结构。
@@ -560,6 +564,8 @@ class Decoder(nn.Module):
 完成上述 Encoder、Decoder 的搭建，就完成了 Transformer 的核心部分，接下来将 Encoder、Decoder 拼接起来再加入 Embedding 层就可以搭建出完整的 Transformer 模型啦。
 
 ## 2.3 搭建一个 Transformer
+
+配套实验：[运行完整的 Transformer 前向传播](./03_assemble_transformer.ipynb) · [Open in Colab](https://colab.research.google.com/github/baixiaokuang/happy-llm/blob/main/docs/chapter2/03_assemble_transformer.ipynb)
 
 在前两章，我们分别深入剖析了 Attention 机制和 Transformer 的核心——Encoder、Decoder 结构，接下来，我们就可以基于上一章实现的组件，搭建起一个完整的 Transformer 模型。
 
